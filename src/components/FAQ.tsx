@@ -26,7 +26,7 @@ const faqData: FAQItem[] = [
   {
     question: "Qual é a duração média das sessões de massagem?",
     answer:
-      "A duração varia entre 50 a 80 minutos dependendo do serviço escolhido (ex: Massagem Relaxante Completa, Drenagem Linfática Completa ou Pedras Quentes).",
+      "A duração das sessões varia de 40 a 50 minutos. Para as massagens completas, a duração é de 1 hora e 30 minutos.",
   },
   {
     question: "Como faço para agendar meu horário?",

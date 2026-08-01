@@ -135,7 +135,6 @@ export default function BookingModal({
               >
                 <option value="Manhã (08h - 12h)">Manhã (08h - 12h)</option>
                 <option value="Tarde (13h - 18h)">Tarde (13h - 18h)</option>
-                <option value="Noite (18h - 20h)">Noite (18h - 20h)</option>
                 <option value="A combinar">A combinar</option>
               </select>
             </div>

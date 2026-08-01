@@ -22,7 +22,7 @@ export default function Benefits() {
       icon: "⏰",
       title: "Horários Flexíveis",
       description:
-        "Agendamentos práticos e adaptáveis para os turnos da manhã, tarde ou noite em Aracoiaba e região.",
+        "Agendamentos práticos e adaptáveis para os turnos da manhã ou tarde em Aracoiaba e região.",
     },
   ];
 
