@@ -15,7 +15,7 @@ const servicesData: ServiceItem[] = [
     title: "Massagem Relaxante Completa",
     badge: "Mais Pedida ★",
     description:
-      "Técnica com movimentos suaves e contínuos, que reduz tensões musculares e alivia o cansaço físico e mental. Proporciona relaxamento profundo, melhora a circulação e traz bem-estar.",
+      "Técnica com movimentos suaves e contínuos, que reduz tensões musculares e alivia o cansaço físico e mental. Proporciona relaxamento profundo, melhora a circulação, alivia desconfortos da rotina e traz bem-estar, equilíbrio e tranquilidade.",
     price: "R$ 120",
     imageSrc: "/massagem_relaxante.jpeg",
   },
@@ -24,7 +24,7 @@ const servicesData: ServiceItem[] = [
     title: "Relaxante + Ventosaterapia",
     badge: "Alívio Profundo",
     description:
-      "Combina o relaxamento da massagem com a técnica de ventosas. Potencializa os resultados: alivia dores profundas, melhora a circulação e elimina toxinas.",
+      "Combina o relaxamento da massagem com a técnica de ventosas, que criam sucção controlada na pele. Potencializa os resultados: alivia dores profundas, melhora a circulação e elimina toxinas. Deixa o corpo revigorado, leve e muito mais solto.",
     price: "R$ 90",
     imageSrc: "/relaxante_ventosaterapia.jpeg",
   },
@@ -33,16 +33,25 @@ const servicesData: ServiceItem[] = [
     title: "Drenagem Linfática Abdômen",
     badge: "Redução de Inchaço",
     description:
-      "Técnica com movimentos leves e precisos. Ajuda a eliminar excesso de líquidos e toxinas, reduzindo o inchaço. Melhora a circulação e auxilia o organismo.",
+      "Técnica com movimentos leves e precisos para estimular o sistema linfático. Ajuda a eliminar excesso de líquidos, toxinas e impurezas, reduzindo o inchaço. Melhora a circulação, fortalece a imunidade e auxilia no funcionamento de todo o organismo.",
     price: "R$ 100",
     imageSrc: "/drenagem_linfatica.jpeg",
+  },
+  {
+    id: "drenagem-completa",
+    title: "Drenagem Linfática Completa",
+    badge: "Detox Corporal",
+    description:
+      "Drenagem corporal completa com manobras suaves e ritmadas. Estimula o sistema linfático em todo o corpo, desintoxica, reduz o inchaço e promove leveza imediata.",
+    price: "R$ 130",
+    imageSrc: "/drenagem_linfatica_completa.jpeg",
   },
   {
     id: "estetica",
     title: "Massagem Estética – Abdômen",
     badge: "Modeladora",
     description:
-      "Manobras firmes voltadas para resultados estéticos. Estimula a circulação local, combate a celulite e melhora a textura da pele, reduzindo medidas.",
+      "Massagem com manobras firmes e específicas, voltada para resultados estéticos. Estimula a circulação local, auxilia na redução de gordura, combate a celulite e melhora a textura da pele. Ajuda a reduzir medidas e deixa o abdômen saudável.",
     price: "R$ 110",
     imageSrc: "/estetica.jpeg",
   },
@@ -51,7 +60,7 @@ const servicesData: ServiceItem[] = [
     title: "Liberação Miofascial + Ventosas",
     badge: "Recuperação Muscular",
     description:
-      "Focada na fáscia (tecido que envolve os músculos). Auxilia na redução da tensão e dor, melhora a mobilidade articular e acelera a recuperação.",
+      "A liberação miofascial é uma técnica de massagem de pressão focada na fáscia — o tecido conjuntivo que envolve os músculos. Ela auxilia na redução da tensão e dor muscular, melhora a mobilidade articular e acelera a recuperação.",
     price: "R$ 100",
     imageSrc: "/liberacao_miofascial.jpeg",
   },
@@ -60,7 +69,7 @@ const servicesData: ServiceItem[] = [
     title: "Massagem com Pedras Quentes",
     badge: "Experiência Premium",
     description:
-      "Técnica relaxante que utiliza pedras aquecidas aplicadas sobre o corpo para ajudar a aliviar tensões musculares, promovendo um relaxamento profundo.",
+      "É uma técnica relaxante que utiliza pedras aquecidas aplicadas sobre o corpo para ajudar a aliviar tensões musculares, promover sensação de bem-estar e proporcionar um momento de relaxamento profundo.",
     price: "R$ 110",
     imageSrc: "/pedras_quentes.jpeg",
   },

@@ -696,6 +696,15 @@ table td.action-td {
     transition: var(--transition-fast);
 }
 
+.form-group select {
+    font-size: 0.88rem;
+    padding-right: 2.2rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    cursor: pointer;
+}
+
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
@@ -826,12 +835,112 @@ table td.action-td {
     transform: translateY(-2px);
 }
 
-.footer-bottom {
+/* ==========================================================================
+   Benefits / Diferenciais Section
+   ========================================================================== */
+.benefits-section {
+    padding: var(--sp-xl) 0;
+    background-color: var(--clr-bg-main);
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+    margin-top: 2.5rem;
+}
+
+.benefit-card {
+    background-color: var(--clr-white);
+    padding: 2rem 1.5rem;
+    border-radius: 16px;
+    border: 1px solid rgba(196, 164, 124, 0.25);
+    box-shadow: var(--shadow-sm);
     text-align: center;
-    padding-top: 2rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-    color: #8c8279;
-    font-size: 0.9rem;
+    transition: var(--transition-smooth);
+}
+
+.benefit-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--clr-accent-light);
+}
+
+.benefit-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.benefit-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.6rem;
+    color: var(--clr-accent);
+}
+
+.benefit-card p {
+    font-size: 0.95rem;
+    color: var(--clr-text-light);
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   FAQ Section (Accordion)
+   ========================================================================== */
+.faq-section {
+    padding: var(--sp-xl) 0;
+    background-color: var(--clr-white);
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: 2.5rem auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.faq-item {
+    background-color: var(--clr-bg-main);
+    border: 1px solid rgba(196, 164, 124, 0.3);
+    border-radius: 14px;
+    padding: 1.2rem 1.5rem;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.faq-item:hover {
+    border-color: var(--clr-accent);
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-question h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--clr-text-main);
+    margin: 0;
+}
+
+.faq-icon {
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--clr-accent);
+}
+
+.faq-answer {
+    margin-top: 0.8rem;
+    padding-top: 0.8rem;
+    border-top: 1px dashed rgba(196, 164, 124, 0.3);
+}
+
+.faq-answer p {
+    font-size: 0.98rem;
+    color: var(--clr-text-light);
+    line-height: 1.65;
 }
 
 /* ==========================================================================

@@ -109,7 +109,7 @@ export default function BookingModal({
             >
               {servicesList.map((item) => (
                 <option key={item.title} value={item.title}>
-                  {item.title} — {item.price}
+                  {item.title} ({item.price})
                 </option>
               ))}
             </select>
