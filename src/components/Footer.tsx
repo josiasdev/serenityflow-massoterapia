@@ -1,0 +1,40 @@
+interface FooterProps {
+  onOpenBooking: () => void;
+}
+
+export default function Footer({ onOpenBooking }: FooterProps) {
+  return (
+    <footer className="footer fade-in-scroll" id="contato">
+      <div className="container">
+        <div className="footer-grid">
+          <div className="footer-info">
+            <h4>Formas de Pagamento</h4>
+            <p>💵 Dinheiro em espécie</p>
+            <p>❖ Transferência via Pix</p>
+          </div>
+
+          <div className="footer-info location-highlight">
+            <h4>📍 Localização</h4>
+            <p className="highlight-text">Atendimento Exclusivo a Domicílio</p>
+            <p className="sub-location">Aracoiaba, Ceará e região</p>
+          </div>
+
+          <div className="footer-contact">
+            <h4>Agendamentos & Contato</h4>
+            <p>📞 <strong>(85) 98673-1750</strong></p>
+            <p className="professional-name">Rayssa Batista — Massoterapeuta</p>
+            <button className="footer-cta" onClick={onOpenBooking}>
+              📱 Agendar pelo WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <div className="footer-bottom">
+          <p>
+            &copy; {new Date().getFullYear()} SerenityFlow Massoterapia por Rayssa Batista. Todos os direitos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}
