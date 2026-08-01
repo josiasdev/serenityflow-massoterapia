@@ -44,7 +44,7 @@ const servicesData: ServiceItem[] = [
     description:
       "Drenagem corporal completa com manobras suaves e ritmadas. Estimula o sistema linfático em todo o corpo, desintoxica, reduz o inchaço e promove leveza imediata.",
     price: "R$ 130",
-    imageSrc: "/drenagem_linfatica_completa.jpeg",
+    imageSrc: "/drenagem_linfatica.jpeg",
   },
   {
     id: "estetica",
