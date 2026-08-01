@@ -801,6 +801,13 @@ table td.action-td {
     margin-bottom: 0.5rem;
 }
 
+.payment-note {
+    font-size: 0.8rem;
+    color: var(--clr-accent-light) !important;
+    margin-top: 0.2rem;
+    font-style: italic;
+}
+
 .highlight-text {
     font-weight: 600;
     color: var(--clr-white) !important;

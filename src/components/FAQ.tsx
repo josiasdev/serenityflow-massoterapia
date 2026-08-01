@@ -16,7 +16,7 @@ const faqData: FAQItem[] = [
   {
     question: "Quais são as formas de pagamento aceitas?",
     answer:
-      "Aceitamos pagamentos via Transferência Pix e Dinheiro em espécie ao final ou no momento do atendimento.",
+      "Aceitamos Dinheiro em espécie, Pix e Cartões de Crédito ou Débito (via maquininha InfinitePay - aceitamos todas as principais bandeiras). Obs: Pagamentos no cartão possuem acréscimo das taxas/juros da maquininha.",
   },
   {
     question: "Preciso preparar algum espaço ou material na minha casa?",

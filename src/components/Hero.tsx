@@ -41,7 +41,7 @@ export default function Hero({ onOpenBooking }: HeroProps) {
         <div className="hero-features">
           <div className="feature-pill">✨ Atendimento Personalizado</div>
           <div className="feature-pill">🏡 Conforto da sua Casa</div>
-          <div className="feature-pill">💳 Dinheiro & Pix</div>
+          <div className="feature-pill">💳 Pix, Dinheiro & Cartão (InfinitePay)</div>
         </div>
       </div>
     </section>

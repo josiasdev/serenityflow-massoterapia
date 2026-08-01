@@ -11,6 +11,8 @@ export default function Footer({ onOpenBooking }: FooterProps) {
             <h4>Formas de Pagamento</h4>
             <p>💵 Dinheiro em espécie</p>
             <p>❖ Transferência via Pix</p>
+            <p>💳 Cartão de Crédito ou Débito (InfinitePay)</p>
+            <p className="payment-note">* Pagamento no cartão possui acréscimo das taxas/juros da maquininha</p>
           </div>
 
           <div className="footer-info location-highlight">
