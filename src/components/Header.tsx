@@ -30,6 +30,7 @@ export default function Header({ onOpenBooking }: HeaderProps) {
           <a href="#" onClick={() => setMobileMenuOpen(false)}>Início</a>
           <a href="#sobre" onClick={() => setMobileMenuOpen(false)}>Sobre</a>
           <a href="#servicos" onClick={() => setMobileMenuOpen(false)}>Serviços</a>
+          <a href="#depoimentos" onClick={() => setMobileMenuOpen(false)}>Depoimentos</a>
           <a href="#precos" onClick={() => setMobileMenuOpen(false)}>Tabela de Preços</a>
           <a href="#agendar" onClick={() => setMobileMenuOpen(false)}>Agendar</a>
           <button

@@ -951,6 +951,109 @@ table td.action-td {
 }
 
 /* ==========================================================================
+   Testimonials Section (Feedback / Depoimentos)
+   ========================================================================== */
+.testimonials {
+    padding: var(--sp-xl) 0;
+    background: radial-gradient(circle at top, #ffffff 0%, var(--clr-bg-main) 80%);
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-xl);
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.testimonials-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.testimonial-card {
+    background-color: var(--clr-white);
+    border: 1px solid rgba(196, 164, 124, 0.25);
+    border-left: 4px solid var(--clr-accent);
+    border-radius: 16px;
+    padding: 1.5rem 1.75rem;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-smooth);
+}
+
+.testimonial-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.testimonial-stars {
+    color: var(--clr-accent);
+    font-size: 1.1rem;
+    letter-spacing: 3px;
+    margin-bottom: 0.6rem;
+}
+
+.testimonial-quote {
+    font-size: 1.05rem;
+    font-style: italic;
+    color: var(--clr-text-main);
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+.testimonial-name {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--clr-accent);
+}
+
+.testimonial-service {
+    font-weight: 400;
+    color: var(--clr-text-light);
+    font-size: 0.9rem;
+}
+
+.whatsapp-screenshot-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.whatsapp-screenshot-frame {
+    width: 100%;
+    max-width: 380px;
+    background-color: var(--clr-white);
+    border: 1px solid var(--clr-accent-light);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    padding: 0.75rem;
+}
+
+.whatsapp-screenshot-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0.5rem 0.75rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--clr-text-main);
+    border-bottom: 1px dashed rgba(196, 164, 124, 0.3);
+    margin-bottom: 0.75rem;
+}
+
+.whatsapp-screenshot-logo {
+    font-size: 1.15rem;
+}
+
+.whatsapp-screenshot {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+/* ==========================================================================
    Responsive Design
    ========================================================================== */
 @media (max-width: 868px) {
@@ -976,6 +1079,8 @@ table td.action-td {
 }
 
 @media (max-width: 768px) {
+    .testimonials-grid { grid-template-columns: 1fr; gap: 2rem; }
+
     .hero h1 { font-size: 2.5rem; }
     .hero .subtitle { font-size: 1rem; }
     .hero-description { font-size: 1rem; }

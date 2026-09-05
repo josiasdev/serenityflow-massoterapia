@@ -6,6 +6,7 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Benefits from "@/components/Benefits";
 import Services from "@/components/Services";
+import Testimonials from "@/components/Testimonials";
 import PriceTable from "@/components/PriceTable";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
@@ -34,6 +35,7 @@ export default function Home() {
       <About />
       <Benefits />
       <Services onOpenBooking={(title) => handleOpenBooking(title)} />
+      <Testimonials />
       <PriceTable onOpenBooking={(title) => handleOpenBooking(title)} />
       <FAQ />
       <Footer onOpenBooking={() => handleOpenBooking()} />
