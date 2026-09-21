@@ -21,7 +21,7 @@ export default function About() {
             <div className="gold-line left"></div>
             <p className="about-name">Rayssa Batista</p>
             <p>
-              Rayssa Batista, 17 anos, é massoterapeuta profissional e
+              Rayssa Batista, 18 anos, é massoterapeuta profissional e
               especialista em massagens relaxantes e terapêuticas. Com técnica
               apurada e cuidado em cada atendimento, proporciona alívio das
               tensões, bem-estar profundo e uma experiência única de relaxamento
