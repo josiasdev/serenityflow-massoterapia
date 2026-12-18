@@ -29,7 +29,7 @@ export default function Testimonials() {
                 </div>
                 <p className="testimonial-quote">&ldquo;{item.quote}&rdquo;</p>
                 <p className="testimonial-name">
-                  — {item.name}
+                  {item.name}
                   {item.service && <span className="testimonial-service"> · {item.service}</span>}
                 </p>
               </div>

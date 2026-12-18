@@ -32,7 +32,7 @@ export default function Footer({ onOpenBooking }: FooterProps) {
           <div className="footer-contact">
             <h4>Agendamentos & Contato</h4>
             <p>📞 <strong>(85) 98673-1750</strong></p>
-            <p className="professional-name">Rayssa Batista — Massoterapeuta</p>
+            <p className="professional-name">Rayssa Batista, Massoterapeuta</p>
             <button className="footer-cta" onClick={onOpenBooking}>
               📱 Agendar pelo WhatsApp
             </button>

@@ -60,7 +60,7 @@ const servicesData: ServiceItem[] = [
     title: "Liberação Miofascial + Ventosas",
     badge: "Recuperação Muscular",
     description:
-      "A liberação miofascial é uma técnica de massagem de pressão focada na fáscia — o tecido conjuntivo que envolve os músculos. Ela auxilia na redução da tensão e dor muscular, melhora a mobilidade articular e acelera a recuperação.",
+      "A liberação miofascial é uma técnica de massagem de pressão focada na fáscia, o tecido conjuntivo que envolve os músculos. Ela auxilia na redução da tensão e dor muscular, melhora a mobilidade articular e acelera a recuperação.",
     price: "R$ 100",
     imageSrc: "/liberacao_miofascial.jpeg",
   },
