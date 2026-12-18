@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import { z } from "zod";
 
 const noLinksOrScripts = (val: string) =>
@@ -183,7 +184,13 @@ export default function BookingModal({
           )}
 
           <button type="submit" className="submit-booking-btn">
-            📲 Confirmar e Enviar no WhatsApp
+            <Image
+              src="/whatsapp-icon.png"
+              alt="WhatsApp"
+              width={18}
+              height={18}
+            />
+            <span>Confirmar e Enviar no WhatsApp</span>
           </button>
         </form>
       </div>
