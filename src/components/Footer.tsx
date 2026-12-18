@@ -32,6 +32,16 @@ export default function Footer({ onOpenBooking }: FooterProps) {
           <div className="footer-contact">
             <h4>Agendamentos & Contato</h4>
             <p>📞 <strong>(85) 98673-1750</strong></p>
+            <p>
+              📸{" "}
+              <a
+                href="https://www.instagram.com/serenityflow_/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                @serenityflow_
+              </a>
+            </p>
             <p className="professional-name">Rayssa Batista, Massoterapeuta</p>
             <button className="footer-cta" onClick={onOpenBooking}>
               📱 Agendar pelo WhatsApp
