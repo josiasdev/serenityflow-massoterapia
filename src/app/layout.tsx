@@ -80,6 +80,9 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+  alternates: {
+    canonical: "https://serenityflow-massoterapia.vercel.app",
+  },
 };
 
 export default function RootLayout({
@@ -87,9 +90,33 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "HealthAndBeautyBusiness",
+    name: "SerenityFlow Massoterapia",
+    url: "https://serenityflow-massoterapia.vercel.app",
+    telephone: "+55-85-98673-1750",
+    image: "https://serenityflow-massoterapia.vercel.app/foto_perfil_rayssa.jpeg",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "R. Juvenal Galeno, S/N",
+      addressLocality: "Aracoiaba",
+      addressRegion: "CE",
+      addressCountry: "BR",
+    },
+    sameAs: ["https://www.instagram.com/serenityflow_/"],
+    hasMap: "https://maps.app.goo.gl/jhre7KrGbmn5Qp6X8",
+  };
+
   return (
     <html lang="pt-BR" className={`${playfair.variable} ${outfit.variable}`}>
-      <body>{children}</body>
+      <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        {children}
+      </body>
     </html>
   );
 }
