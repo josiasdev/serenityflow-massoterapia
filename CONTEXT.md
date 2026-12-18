@@ -4,7 +4,7 @@
 
 Este documento descreve o contexto técnico, decisões arquiteturais, regras de design e estratégias de integração da aplicação frontend web para a **SerenityFlow Massoterapia**, focada nos serviços prestados por **Rayssa Batista**.
 
-O objetivo principal da aplicação é ser uma landing page de alta conversão, responsiva e elegante, permitindo que clientes em **Aracoiaba, Ceará e região** conheçam os serviços de massoterapia a domicílio e agendem horários de forma simples e direta pelo WhatsApp.
+O objetivo principal da aplicação é ser uma landing page de alta conversão, responsiva e elegante, permitindo que clientes em **Aracoiaba, Ceará** conheçam os serviços de massoterapia presencial e agendem horários de forma simples e direta pelo WhatsApp.
 
 ---
 
@@ -21,13 +21,14 @@ O objetivo principal da aplicação é ser uma landing page de alta conversão, 
 
 | Componente | Tipo | Responsabilidade |
 | :--- | :--- | :--- |
-| `src/app/page.tsx` | Client Component | Orquestra a página principal, mantendo o estado global do modal de agendamento (`isBookingOpen` e `selectedService`). |
+| `src/app/page.tsx` | Server Component | Ponto de entrada estático que renderiza o `PageClientWrapper`. |
+| `PageClientWrapper.tsx` | Client Component | Orquestra o estado do modal de agendamento (`isBookingOpen` e `selectedService`) e carrega o `BookingModal` sob demanda via `next/dynamic`. |
 | `Header.tsx` | Client Component | Barra de navegação superior fixa com estilo glassmorphism, menu responsivo mobile e CTA de agendamento. |
 | `Hero.tsx` | Server/Client Component | Seção inicial com selo de localização ("Aracoiaba, CE"), logo da empresa (180px circular), título e botões primários. |
 | `About.tsx` | Server Component | Apresentação profissional de Rayssa Batista com a foto de perfil circular em destaque (360px com borda dourada). |
 | `Services.tsx` | Client Component | Grid dos 6 serviços principais com foto, badge informativa, descrição, preço e botão "Agendar este". |
 | `PriceTable.tsx` | Client Component | Tabela comparativa completa de preços com ações de agendamento por linha. |
-| `BookingModal.tsx` | Client Component | Modal sobreposto com formulário completo para agendamento e gerador de mensagem estruturada para WhatsApp. |
+| `BookingModal.tsx` | Client Component (Dynamic) | Modal sobreposto com validação Zod, layout responsivo para celular e gerador de mensagem estruturada para WhatsApp. |
 | `FloatingWhatsApp.tsx` | Client Component | Botão flutuante no canto inferior direito com animação de pulso para rápido agendamento. |
 | `Footer.tsx` | Server Component | Informações de formas de pagamento (Pix/Dinheiro), localização e contatos finais. |
 | `FadeInObserver.tsx` | Client Component | Observador de interseção DOM para animação suave de revelação de elementos na rolagem. |
@@ -45,6 +46,7 @@ O objetivo principal da aplicação é ser uma landing page de alta conversão, 
 | Massagem Estética – Abdômen | R$ 110 | Modeladora |
 | Liberação Miofascial + Ventosas | R$ 100 | Recuperação Muscular |
 | Massagem com Pedras Quentes | R$ 110 | Experiência Premium |
+| Limpeza de Pele | R$ 90 | Cuidado Facial |
 
 ---
 

@@ -31,8 +31,10 @@ Para atender a essa necessidade, **Josias Batista**, irmão de **Rayssa Batista*
 - **Linguagem**: [TypeScript](https://www.typescriptlang.org/)
 - **Estilização**: Vanilla CSS com Variáveis CSS Globais, Design System sob medida (Creme, Dourado e Marrom) e Glassmorphism
 - **Tipografia**: `next/font/google` com as fontes *Playfair Display* (títulos) e *Outfit* (corpo de texto)
-- **Otimização de Imagens**: Componente `next/image` para performance e carregamento estático
-- **Deploy**: Otimizado para implantação na [Vercel](https://vercel.com/)
+- **Otimização de Imagens**: Componente `next/image` com suporte a AVIF/WebP e carregamento estático
+- **Validação**: [Zod](https://zod.dev/) para validação e sanitização dos campos do agendamento
+- **Monitoramento e SEO**: `@vercel/speed-insights`, `robots.ts`, `sitemap.ts` e dados estruturados JSON-LD (`HealthAndBeautyBusiness`)
+- **Deploy**: Otimizado para implantação na [Vercel](https://vercel.com/) com headers HTTP de segurança e CSP restrita
 
 ---
 
@@ -42,9 +44,10 @@ Para atender a essa necessidade, **Josias Batista**, irmão de **Rayssa Batista*
 2. **Hero Section**: Apresentação da marca com a logo circular de 180px, selo de localização com link para o Google Maps (`R. Juvenal Galeno, S/N - Aracoiaba, CE`) e chamadas de ação.
 3. **Seção Sobre Mim**: Perfil de Rayssa Batista com moldura circular destacada (360px) com borda dourada.
 4. **Catálogo de Serviços**: Cards dinâmicos para cada protocolo com fotos em alta definição, preços atualizados e selos explicativos.
-5. **Modal de Agendamento via WhatsApp**: Formulário interativo que coleta Nome, Serviço, Data, Turno e Observações, gerando uma mensagem pré-formatada pronta para envio no WhatsApp **`(85) 98673-1750`**.
+5. **Modal de Agendamento via WhatsApp**: Carregado sob demanda (`next/dynamic`) com validação via Zod, coletando Nome, Serviço, Data, Turno e Observações, gerando uma mensagem pré-formatada pronta para envio no WhatsApp **`(85) 98673-1750`**.
 6. **Botão Flutuante de WhatsApp**: Botão fixado no canto inferior para rápida conversão.
 7. **Tabela de Preços Completa**: Tabela organizada para consulta rápida de todos os valores.
+8. **SEO e Segurança**: `robots.txt`, `sitemap.xml`, JSON-LD local, headers de segurança HTTP e Content Security Policy (CSP).
 
 ---
 
@@ -56,9 +59,12 @@ frontend/
 ├── src/
 │   ├── app/
 │   │   ├── globals.css      # Sistema de design, utilitários, temas e responsividade
-│   │   ├── layout.tsx       # Root layout com configuração das fontes do Google Fonts
-│   │   └── page.tsx         # Montagem da página principal e gerenciamento de estado do modal
+│   │   ├── layout.tsx       # Root layout, fontes, JSON-LD e SpeedInsights
+│   │   ├── page.tsx         # Server Component principal
+│   │   ├── robots.ts        # Regras de indexação para buscadores
+│   │   └── sitemap.ts       # Sitemap dinâmico
 │   └── components/
+│       ├── PageClientWrapper.tsx # Wrapper client com estado do modal
 │       ├── Header.tsx       # Barra de navegação glassmorphic
 │       ├── Hero.tsx         # Seção principal com logo e CTAs
 │       ├── About.tsx        # Apresentação profissional com foto circular
