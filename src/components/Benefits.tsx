@@ -2,9 +2,9 @@ export default function Benefits() {
   const benefitsList = [
     {
       icon: "🏡",
-      title: "No Conforto do Seu Lar",
+      title: "Ambiente Acolhedor",
       description:
-        "Sem necessidade de enfrentar trânsito ou deslocamento pós-sessão. Desfrute do relaxamento profundo no seu próprio ambiente.",
+        "Espaço preparado com conforto, tranquilidade e privacidade para você desfrutar de um relaxamento profundo em Aracoiaba.",
     },
     {
       icon: "🧴",
@@ -22,7 +22,7 @@ export default function Benefits() {
       icon: "⏰",
       title: "Horários Flexíveis",
       description:
-        "Agendamentos práticos e adaptáveis para os turnos da manhã ou tarde em Aracoiaba e região.",
+        "Agendamentos práticos e adaptáveis para os turnos da manhã ou tarde em Aracoiaba, CE.",
     },
   ];
 

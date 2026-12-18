@@ -32,7 +32,6 @@ export default function BookingModal({
   const [service, setService] = useState(selectedServiceTitle || servicesList[0].title);
   const [date, setDate] = useState("");
   const [time, setTime] = useState("Manhã (08h - 12h)");
-  const [address, setAddress] = useState("");
   const [notes, setNotes] = useState("");
 
   useEffect(() => {
@@ -57,9 +56,6 @@ export default function BookingModal({
       message += `📅 *Data Desejada:* ${day}/${month}/${year}\n`;
     }
     message += `⏰ *Turno/Horário:* ${time}\n`;
-    if (address) {
-      message += `📍 *Endereço/Bairro:* ${address}\n`;
-    }
     if (notes) {
       message += `📝 *Observações:* ${notes}\n`;
     }
@@ -138,17 +134,6 @@ export default function BookingModal({
                 <option value="A combinar">A combinar</option>
               </select>
             </div>
-          </div>
-
-          <div className="form-group">
-            <label htmlFor="address">Bairro / Endereço (Atendimento a Domicílio)</label>
-            <input
-              type="text"
-              id="address"
-              placeholder="Ex: Centro, Aracoiaba - CE"
-              value={address}
-              onChange={(e) => setAddress(e.target.value)}
-            />
           </div>
 
           <div className="form-group">

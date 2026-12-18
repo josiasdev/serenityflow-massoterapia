@@ -9,9 +9,9 @@ interface FAQItem {
 
 const faqData: FAQItem[] = [
   {
-    question: "Como funciona o atendimento a domicílio em Aracoiaba?",
+    question: "Onde acontecem os atendimentos em Aracoiaba?",
     answer:
-      "A massoterapeuta Rayssa Batista leva todos os materiais necessários até a sua residência para realizar o atendimento com total higiene, conforto e praticidade no ambiente da sua casa.",
+      "Os atendimentos são realizados de forma totalmente presencial na R. Juvenal Galeno, S/N - Aracoiaba, CE. Você pode conferir a localização exata pelo link do Google Maps no site.",
   },
   {
     question: "Quais são as formas de pagamento aceitas?",
@@ -19,9 +19,9 @@ const faqData: FAQItem[] = [
       "Aceitamos Dinheiro em espécie, Pix e Cartões de Crédito ou Débito (via maquininha InfinitePay - aceitamos todas as principais bandeiras). Obs: Pagamentos no cartão possuem acréscimo das taxas/juros da maquininha.",
   },
   {
-    question: "Preciso preparar algum espaço ou material na minha casa?",
+    question: "Preciso levar algum material para a sessão?",
     answer:
-      "Apenas um espaço calmo e arejado para acomodação. Todos os óleos, cremes e insumos de atendimento são levados pela profissional.",
+      "Não! Todos os óleos, cremes e insumos necessários para o atendimento são fornecidos no local com total higiene e conforto.",
   },
   {
     question: "Qual é a duração média das sessões de massagem?",
