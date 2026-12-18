@@ -16,7 +16,7 @@ O desafio inicial era transformar o atendimento divulgado apenas por redes socia
 
 ## Proposta de Solução Tecnológica
 
-Aplicando a base técnica adquirida no curso técnico em Informática, também cursado na [EEEP Doutor Salomão Alves de Moura](https://eeepsam.com.br), foi desenvolvida uma landing page focada em performance, clareza e conversão:
+Para atender a essa necessidade, **Josias Batista**, irmão de **Rayssa Batista**, desenvolveu esta landing page focada em performance, clareza e conversão:
 
 - Apresentação clara dos serviços (incluindo Massagem Relaxante, Ventosaterapia, Drenagem Linfática, Liberação Miofascial, Pedras Quentes e Limpeza de Pele) com tabela de preços completa.
 - Fluxo de agendamento interativo integrado ao WhatsApp, enviando os dados da sessão já formatados.
