@@ -11,6 +11,7 @@ const priceList: PriceItem[] = [
   { name: "Massagem estética (abdômen)", price: "R$ 110" },
   { name: "Liberação miofascial + ventosaterapia", price: "R$ 100" },
   { name: "Massagem com pedras quentes", price: "R$ 110" },
+  { name: "Limpeza de pele", price: "R$ 90" },
 ];
 
 interface PriceTableProps {
