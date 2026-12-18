@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 interface FooterProps {
   onOpenBooking: () => void;
 }
@@ -31,9 +33,23 @@ export default function Footer({ onOpenBooking }: FooterProps) {
 
           <div className="footer-contact">
             <h4>Agendamentos & Contato</h4>
-            <p>📞 <strong>(85) 98673-1750</strong></p>
-            <p>
-              📸{" "}
+            <p style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+              <Image
+                src="/whatsapp-icon.png"
+                alt="WhatsApp"
+                width={18}
+                height={18}
+              />
+              <strong>(85) 98673-1750</strong>
+            </p>
+            <p style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+              <Image
+                src="/instagram-icon.jpg"
+                alt="Instagram"
+                width={18}
+                height={18}
+                style={{ borderRadius: "50%" }}
+              />
               <a
                 href="https://www.instagram.com/serenityflow_/"
                 target="_blank"
