@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import dynamic from "next/dynamic";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
@@ -11,8 +12,11 @@ import PriceTable from "@/components/PriceTable";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 import FadeInObserver from "@/components/FadeInObserver";
-import BookingModal from "@/components/BookingModal";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
+
+const BookingModal = dynamic(() => import("@/components/BookingModal"), {
+  ssr: false,
+});
 
 export default function PageClientWrapper() {
   const [isBookingOpen, setIsBookingOpen] = useState(false);
