@@ -45,6 +45,7 @@ export default function Testimonials() {
               <Image
                 src="/whatsapp_feedback.jpeg"
                 alt="Depoimento de cliente enviado via WhatsApp"
+                loading="eager"
                 width={600}
                 height={900}
                 className="whatsapp-screenshot"

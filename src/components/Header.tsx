@@ -39,8 +39,15 @@ export default function Header({ onOpenBooking }: HeaderProps) {
               setMobileMenuOpen(false);
               onOpenBooking();
             }}
+            style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}
           >
-            🗓️ Agendar no WhatsApp
+            <Image
+              src="/whatsapp-icon.png"
+              alt="WhatsApp"
+              width={16}
+              height={16}
+            />
+            Agendar no WhatsApp
           </button>
         </nav>
 

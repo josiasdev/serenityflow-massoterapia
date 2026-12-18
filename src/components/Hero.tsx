@@ -35,8 +35,18 @@ export default function Hero({ onOpenBooking }: HeroProps) {
         </p>
 
         <div className="hero-buttons">
-          <button className="cta-button primary" onClick={onOpenBooking}>
-            🗓️ Agendar no WhatsApp
+          <button
+            className="cta-button primary"
+            onClick={onOpenBooking}
+            style={{ display: "inline-flex", alignItems: "center", gap: "8px" }}
+          >
+            <Image
+              src="/whatsapp-icon.png"
+              alt="WhatsApp"
+              width={18}
+              height={18}
+            />
+            Agendar no WhatsApp
           </button>
           <a href="#servicos" className="cta-button secondary">
             Conhecer Serviços

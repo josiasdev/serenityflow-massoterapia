@@ -59,8 +59,18 @@ export default function Footer({ onOpenBooking }: FooterProps) {
               </a>
             </p>
             <p className="professional-name">Rayssa Batista, Massoterapeuta</p>
-            <button className="footer-cta" onClick={onOpenBooking}>
-              📱 Agendar pelo WhatsApp
+            <button
+              className="footer-cta"
+              onClick={onOpenBooking}
+              style={{ display: "inline-flex", alignItems: "center", gap: "8px" }}
+            >
+              <Image
+                src="/whatsapp-icon.png"
+                alt="WhatsApp"
+                width={18}
+                height={18}
+              />
+              Agendar pelo WhatsApp
             </button>
           </div>
         </div>
