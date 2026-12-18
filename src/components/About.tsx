@@ -11,6 +11,7 @@ export default function About() {
               alt="Rayssa Batista"
               width={500}
               height={500}
+              sizes="(max-width: 768px) 280px, 360px"
               priority
               className="about-image"
               style={{ objectFit: "cover" }}

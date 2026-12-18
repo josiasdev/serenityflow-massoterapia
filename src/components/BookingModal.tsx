@@ -1,6 +1,23 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { z } from "zod";
+
+const noLinksOrScripts = (val: string) =>
+  !/(https?:\/\/|<script)/i.test(val);
+
+const bookingSchema = z.object({
+  name: z
+    .string()
+    .trim()
+    .max(80, "O nome deve ter no máximo 80 caracteres.")
+    .refine(noLinksOrScripts, "Links ou scripts não são permitidos."),
+  notes: z
+    .string()
+    .trim()
+    .max(300, "As observações devem ter no máximo 300 caracteres.")
+    .refine(noLinksOrScripts, "Links ou scripts não são permitidos."),
+});
 
 export interface ServiceOption {
   title: string;
@@ -34,6 +51,7 @@ export default function BookingModal({
   const [date, setDate] = useState("");
   const [time, setTime] = useState("Manhã (08h - 12h)");
   const [notes, setNotes] = useState("");
+  const [error, setError] = useState("");
 
   useEffect(() => {
     if (selectedServiceTitle) {
@@ -45,27 +63,37 @@ export default function BookingModal({
 
   const handleSendWhatsApp = (e: React.FormEvent) => {
     e.preventDefault();
+    setError("");
+
+    const parsed = bookingSchema.safeParse({ name, notes });
+    if (!parsed.success) {
+      setError(parsed.error.issues[0]?.message || "Dados inválidos.");
+      return;
+    }
+
+    const safeName = parsed.data.name;
+    const safeNotes = parsed.data.notes;
 
     const matchedService = servicesList.find((s) => s.title === service);
     const servicePrice = matchedService ? ` (${matchedService.price})` : "";
 
     let message = `✨ *Agendamento - SerenityFlow Massoterapia* ✨\n\n`;
-    message += `👤 *Nome:* ${name || "Cliente"}\n`;
+    message += `👤 *Nome:* ${safeName || "Cliente"}\n`;
     message += `💆‍♀️ *Serviço:* ${service}${servicePrice}\n`;
     if (date) {
       const [year, month, day] = date.split("-");
       message += `📅 *Data Desejada:* ${day}/${month}/${year}\n`;
     }
     message += `⏰ *Turno/Horário:* ${time}\n`;
-    if (notes) {
-      message += `📝 *Observações:* ${notes}\n`;
+    if (safeNotes) {
+      message += `📝 *Observações:* ${safeNotes}\n`;
     }
     message += `\nOlá Rayssa, gostaria de verificar a disponibilidade para este agendamento! 😊`;
 
     const encodedMessage = encodeURIComponent(message);
     const whatsappUrl = `https://wa.me/5585986731750?text=${encodedMessage}`;
 
-    window.open(whatsappUrl, "_blank");
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
     onClose();
   };
 
@@ -147,6 +175,12 @@ export default function BookingModal({
               onChange={(e) => setNotes(e.target.value)}
             ></textarea>
           </div>
+
+          {error && (
+            <p style={{ color: "#b91c1c", fontSize: "0.9rem", marginBottom: "10px" }}>
+              {error}
+            </p>
+          )}
 
           <button type="submit" className="submit-booking-btn">
             📲 Confirmar e Enviar no WhatsApp
