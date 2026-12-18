@@ -8,9 +8,14 @@ export default function Hero({ onOpenBooking }: HeroProps) {
   return (
     <section className="hero">
       <div className="hero-content fade-in">
-        <div className="location-badge">
-          📍 Atendimento Exclusivo a Domicílio em Aracoiaba, Ceará
-        </div>
+        <a
+          href="https://maps.app.goo.gl/jhre7KrGbmn5Qp6X8"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="location-badge"
+        >
+          📍 R. Juvenal Galeno, S/N - Aracoiaba, CE
+        </a>
 
         <div className="logo-container">
           <Image
@@ -26,7 +31,7 @@ export default function Hero({ onOpenBooking }: HeroProps) {
         <h1>SerenityFlow</h1>
         <p className="subtitle">Massoterapia & Bem-Estar</p>
         <p className="hero-description">
-          Permita-se relaxar. Alívio de tensões, drenagem linfática e massagens terapêuticas no conforto do seu lar com <strong>Rayssa Batista</strong>.
+          Permita-se relaxar. Alívio de tensões, drenagem linfática e massagens terapêuticas em um ambiente acolhedor com <strong>Rayssa Batista</strong>.
         </p>
 
         <div className="hero-buttons">

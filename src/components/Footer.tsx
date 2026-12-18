@@ -17,8 +17,16 @@ export default function Footer({ onOpenBooking }: FooterProps) {
 
           <div className="footer-info location-highlight">
             <h4>📍 Localização</h4>
-            <p className="highlight-text">Atendimento Exclusivo a Domicílio</p>
-            <p className="sub-location">Aracoiaba, Ceará e região</p>
+            <p className="highlight-text">Atendimento Presencial</p>
+            <p className="sub-location">
+              <a
+                href="https://maps.app.goo.gl/jhre7KrGbmn5Qp6X8"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                R. Juvenal Galeno, S/N - Aracoiaba, CE (Ver no Maps)
+              </a>
+            </p>
           </div>
 
           <div className="footer-contact">
