@@ -1,10 +1,31 @@
-# SerenityFlow Massoterapia — Landing Page (Next.js + TypeScript)
+# SerenityFlow Massoterapia: Landing Page (Next.js + TypeScript)
 
-Este repositório contém o código-fonte da aplicação web da **SerenityFlow Massoterapia**, desenvolvida para apresentar os serviços de massoterapia oferecidos por **Rayssa Batista** (Atendimento Exclusivo a Domicílio em Aracoiaba, Ceará e região) e permitir o agendamento interativo de consultas via WhatsApp.
+Este repositório contém o código-fonte da aplicação web da **SerenityFlow Massoterapia**, desenvolvida para apresentar os serviços de massoterapia oferecidos por **Rayssa Batista** em Aracoiaba, Ceará, e permitir o agendamento presencial de consultas via WhatsApp.
+
+- Site em produção: [serenityflow-massoterapia.vercel.app](https://serenityflow-massoterapia.vercel.app)
+- Instagram oficial: [@serenityflow_](https://www.instagram.com/serenityflow_/)
+- Localização: [R. Juvenal Galeno, S/N - Aracoiaba, CE](https://maps.app.goo.gl/jhre7KrGbmn5Qp6X8)
 
 ---
 
-## 🛠 Tecnologias Utilizadas
+## O Problema
+
+Ao concluir o ensino médio integrado ao curso técnico em Massoterapia pela [Escola Estadual de Educação Profissional Doutor Salomão Alves de Moura](https://eeepsam.com.br) (Tv. Sólon Lima Verde, sn, Aracoiaba - CE, 62750-000), Rayssa Batista iniciou seu próprio empreendimento na área de terapias manuais e bem-estar.
+
+O desafio inicial era transformar o atendimento divulgado apenas por redes sociais em uma presença digital profissional, centralizando informações sobre protocolos, valores, localização exata do espaço presencial e um fluxo rápido de agendamento para clientes locais.
+
+## Proposta de Solução Tecnológica
+
+Aplicando a base técnica adquirida no curso técnico em Informática, também cursado na [EEEP Doutor Salomão Alves de Moura](https://eeepsam.com.br), foi desenvolvida uma landing page focada em performance, clareza e conversão:
+
+- Apresentação clara dos serviços (incluindo Massagem Relaxante, Ventosaterapia, Drenagem Linfática, Liberação Miofascial, Pedras Quentes e Limpeza de Pele) com tabela de preços completa.
+- Fluxo de agendamento interativo integrado ao WhatsApp, enviando os dados da sessão já formatados.
+- Integração direta com o Google Maps para facilitar a chegada ao atendimento presencial em Aracoiaba, CE.
+- Arquitetura leve em Next.js com TypeScript e deploy contínuo na Vercel.
+
+---
+
+## Tecnologias Utilizadas
 
 - **Framework**: [Next.js 14+](https://nextjs.org/) (App Router)
 - **Linguagem**: [TypeScript](https://www.typescriptlang.org/)
@@ -15,19 +36,19 @@ Este repositório contém o código-fonte da aplicação web da **SerenityFlow M
 
 ---
 
-## ✨ Funcionalidades Principais
+## Funcionalidades Principais
 
 1. **Header Glassmorphic**: Navbar fixa translúcida com navegação suave para seções da página e botão direto de agendamento.
-2. **Hero Section Impactante**: Apresentação da marca com a logo circular de 180px, selo de localização ("Aracoiaba, Ceará") e chamadas de ação.
-3. **Seção Sobre Mim**: Perfil de Rayssa Batista com moldura circular destacada (360px) com borda dourada elegante.
-4. **Catálogo de Serviços**: Cards dinâmicos para cada tipo de massagem com fotos em alta definição, preços atualizados e selos explicativos (*"Mais Pedida ★"*, *"Alívio Profundo"*, *"Recuperação Muscular"*, etc.).
-5. **Modal de Agendamento via WhatsApp**: Formulário interativo que coleta Nome, Serviço, Data, Turno, Endereço e Observações, gerando uma mensagem pré-formatada pronta para envio no WhatsApp da Rayssa **`(85) 98673-1750`**.
-6. **Botão Flutuante de WhatsApp**: Botão fixado no canto inferior com animação *pulse* para rápida conversão.
-7. **Tabela de Preços Completa**: Tabela organizada para rápida consulta de todos os valores.
+2. **Hero Section**: Apresentação da marca com a logo circular de 180px, selo de localização com link para o Google Maps (`R. Juvenal Galeno, S/N - Aracoiaba, CE`) e chamadas de ação.
+3. **Seção Sobre Mim**: Perfil de Rayssa Batista com moldura circular destacada (360px) com borda dourada.
+4. **Catálogo de Serviços**: Cards dinâmicos para cada protocolo com fotos em alta definição, preços atualizados e selos explicativos.
+5. **Modal de Agendamento via WhatsApp**: Formulário interativo que coleta Nome, Serviço, Data, Turno e Observações, gerando uma mensagem pré-formatada pronta para envio no WhatsApp **`(85) 98673-1750`**.
+6. **Botão Flutuante de WhatsApp**: Botão fixado no canto inferior para rápida conversão.
+7. **Tabela de Preços Completa**: Tabela organizada para consulta rápida de todos os valores.
 
 ---
 
-## 📁 Estrutura de Pastas
+## Estrutura de Pastas
 
 ```
 frontend/
@@ -54,7 +75,7 @@ frontend/
 
 ---
 
-## 🚀 Como Executar Localmente
+## Como Executar Localmente
 
 ### Pré-requisitos
 - Node.js v18+ instalado
@@ -62,88 +83,14 @@ frontend/
 
 ### Passos
 
-1. Entre no diretório `frontend`:
-   ```bash
-   cd frontend
-   ```
-
-2. Instale as dependências:
+1. Instale as dependências:
    ```bash
    npm install
    ```
 
-3. Execute o servidor de desenvolvimento:
+2. Execute o servidor de desenvolvimento:
    ```bash
    npm run dev
    ```
 
-4. Abra `http://localhost:3000` no seu navegador.
-
----
-
-## 📦 Build para Produção
-
-Para testar a compilação final e verificação de tipos TypeScript:
-
-```bash
-npm run build
-npm run start
-```
-
----
-
-## 🏷️ Nome Sugerido para o Repositório no GitHub
-
-Ao criar o repositório no GitHub para subir o projeto da Landing Page, recomendamos um dos seguintes nomes:
-
-- **`serenityflow-massoterapia`** *(Recomendado — Nome da marca)*
-- **`rayssa-batista-massoterapia`**
-- **`catalogo-rayssa-batista`**
-
----
-
-## 🌐 Passo a Passo para Subir APENAS a pasta `frontend` no GitHub e Vercel
-
-### Passo 1: Criar o Repositório no GitHub
-1. Acesse o [GitHub](https://github.com/new) e clique em **New Repository**.
-2. Digite o nome: **`serenityflow-massoterapia`**.
-3. Deixe o repositório como **Público** (ou Privado) e **não** marque para inicializar com README (pois já temos este arquivo).
-4. Clique em **Create repository**.
-
-### Passo 2: Subir o código da pasta `frontend`
-Abra o terminal dentro da pasta `frontend`:
-
-```bash
-cd "/home/josias/Projetos/catalogo rayssa/frontend"
-
-# 1. Inicializar o repositório Git isolado na pasta frontend
-git init
-
-# 2. Adicionar todos os arquivos da landing page
-git add .
-
-# 3. Criar o commit inicial
-git commit -m "feat: landing page SerenityFlow em Next.js com agendamento via WhatsApp"
-
-# 4. Alterar a branch principal para main
-git branch -M main
-
-# 5. Adicionar o link do seu novo repositório GitHub (substitua SEU-USUARIO pelo seu usuário do GitHub)
-git remote add origin https://github.com/SEU-USUARIO/serenityflow-massoterapia.git
-
-# 6. Enviar para o GitHub
-git push -u origin main
-```
-
----
-
-### Passo 3: Fazer o Deploy Gratuito na Vercel
-
-1. Acesse o [Vercel Dashboard](https://vercel.com/new) e faça login com sua conta do GitHub.
-2. Clique em **"Add New..." > "Project"**.
-3. Na lista de repositórios, encontre **`serenityflow-massoterapia`** e clique em **Import**.
-4. Na tela de configuração:
-   - **Framework Preset**: O Vercel detectará automaticamente **Next.js**.
-   - **Root Directory**: Como você subiu apenas a pasta `frontend`, deixe como `./` (raiz).
-5. Clique no botão **Deploy**.
-6. Em menos de 1 minuto, a Vercel vai gerar o seu link oficial (ex: `https://serenityflow-massoterapia.vercel.app`)! 🎉
+3. Abra `http://localhost:3000` no seu navegador.
