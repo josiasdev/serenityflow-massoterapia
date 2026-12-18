@@ -73,6 +73,15 @@ const servicesData: ServiceItem[] = [
     price: "R$ 110",
     imageSrc: "/pedras_quentes.jpeg",
   },
+  {
+    id: "limpeza-pele",
+    title: "Limpeza de Pele",
+    badge: "Cuidado Facial",
+    description:
+      "Um protocolo facial exclusivo, desenvolvido para promover equilíbrio, hidratação e revitalização da pele. Sem extração de cravos, prioriza o cuidado da barreira da pele, auxiliando no controle da oleosidade, conforto de peles ressecadas e manutenção do pH cutâneo.",
+    price: "R$ 90",
+    imageSrc: "/limpeza_pele.jpg",
+  },
 ];
 
 interface ServicesProps {
