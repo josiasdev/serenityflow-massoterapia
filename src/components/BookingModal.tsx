@@ -15,6 +15,7 @@ export const servicesList: ServiceOption[] = [
   { title: "Massagem Estética – Abdômen", price: "R$ 110" },
   { title: "Liberação Miofascial + Ventosas", price: "R$ 100" },
   { title: "Massagem com Pedras Quentes", price: "R$ 110" },
+  { title: "Limpeza de Pele", price: "R$ 90" },
 ];
 
 interface BookingModalProps {
